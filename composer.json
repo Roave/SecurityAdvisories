@@ -809,6 +809,7 @@
         "renolit/reint-downloadmanager": "<4.0.2|>=5,<5.0.1",
         "reportico-web/reportico": "<=8.1",
         "rhukster/dom-sanitizer": "<1.0.10",
+        "rhyru9/waffle": "<0.2.1",
         "rmccue/requests": ">=1.6,<1.8",
         "roadiz/documents": "<2.3.42|>=2.4,<2.5.44|>=2.6,<2.6.28|>=2.7,<2.7.9",
         "roadiz/openid": "<2.3.43|>=2.5,<2.5.45|>=2.6,<2.6.31|>=2.7,<2.7.18",
