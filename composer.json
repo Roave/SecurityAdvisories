@@ -101,7 +101,7 @@
         "barryvdh/laravel-translation-manager": "<0.6.8",
         "barzahlen/barzahlen-php": "<2.0.1",
         "baserproject/baser-core": "<5.3",
-        "baserproject/basercms": "<=5.2.2",
+        "baserproject/basercms": "<=5.2.9",
         "bassjobsen/bootstrap-3-typeahead": ">4.0.2",
         "bazaarvoice/bazaarvoice-magento2-ext": ">=8,<9.1.11",
         "bbpress/bbpress": "<2.6.5",
