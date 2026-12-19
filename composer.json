@@ -721,6 +721,7 @@
         "pagarme/pagarme-php": "<3",
         "pagekit/pagekit": "<=1.0.18",
         "pagemachine/typo3-formlog": "<2.4.11|>=2.5,<2.6.3",
+        "paragonie/certainty": ">=1,<2.10|>=3,<3.3",
         "paragonie/ecc": "<2.0.1",
         "paragonie/halite": ">=5,<5.1.5",
         "paragonie/random_compat": "<2",
